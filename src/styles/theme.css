@@ -1,0 +1,33 @@
+/* ══════════════════════════
+   THEME TOKENS
+   Dark is the default (:root). Adding class "light" on <html> flips the
+   whole palette to the light scheme below. Every UI color resolves through
+   one of these variables so the two themes stay in sync.
+══════════════════════════ */
+:root{
+  --bg:#0a0a10; --bg-2:#0d0d14; --bg-3:#13131c;
+  --surface:#111118; --surface-2:#18181f; --surface-3:#16161e; --surface-4:#1a1a24;
+  --surface-5:#1c1c24; --surface-6:#1e1e2a; --surface-7:#1a1a2e;
+  --border:#222230; --border-2:#2a2a3a; --border-3:#3a3a4a; --border-4:#333348;
+  --text:#e0e0ee; --text-2:#c0c0d0; --text-3:#9090b0; --text-hd:#8a8ab0;
+  --text-muted:#7070a0; --text-dim:#555570; --text-dimm:#444460; --text-dimm2:#666680;
+  --accent:#00e5a0; --accent-hover:#00ffb3; --purple:#9080ff; --purple-2:#bc8cff;
+  --red:#ff6060; --orange:#ffaa30;
+  --accent-rgb:0,229,160; --purple-rgb:120,100,255; --orange-rgb:255,160,60; --red-rgb:255,80,80; --purple2-rgb:188,140,255;
+}
+html.light{
+  --bg:#eceef3; --bg-2:#e4e7ed; --bg-3:#e8eaf0;
+  --surface:#ffffff; --surface-2:#f3f4f8; --surface-3:#eef0f5; --surface-4:#e9ebf1;
+  --surface-5:#eceef3; --surface-6:#e6e8ef; --surface-7:#e9eaf4;
+  --border:#e1e3ea; --border-2:#d0d3dc; --border-3:#bcc0cb; --border-4:#c4c8d3;
+  --text:#1b1b28; --text-2:#33334a; --text-3:#4f4f6b; --text-hd:#56567a;
+  --text-muted:#5e5e7e; --text-dim:#7c7c98; --text-dimm:#9696b0; --text-dimm2:#70708c;
+  --accent:#00c98f; --accent-hover:#00e0a0; --purple:#6e44ff; --purple-2:#a07cff;
+  --red:#ff3b54; --orange:#ff9405;
+  --accent-rgb:0,222,160; --purple-rgb:110,68,255; --orange-rgb:255,148,5; --red-rgb:255,59,84; --purple2-rgb:160,124,255;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:monospace;font-size:13px;display:flex;height:100vh;overflow:hidden;transition:background .2s ease,color .2s ease;cursor:default;}
+#root{display:flex;flex:1;height:100vh;overflow:hidden;}
+::-webkit-scrollbar{width:4px;height:4px;}
+::-webkit-scrollbar-thumb{background:var(--border-2);border-radius:2px;}

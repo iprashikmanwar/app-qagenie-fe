@@ -1,0 +1,25 @@
+/** Barrel for the service layer. Import services from here, never call
+ *  `http`/`fetch` directly inside components. */
+export { http, HttpError } from './http'
+export { API_BASE_URL } from './config'
+
+export { catalogService } from './catalog.service'
+export { dashboardService } from './dashboard.service'
+export { scenariosService } from './scenarios.service'
+export { testDataService } from './testData.service'
+export { applicationsService } from './applications.service'
+export { executionService } from './execution.service'
+export { usersService } from './users.service'
+export { coverageService } from './coverage.service'
+export { projectService } from './project.service'
+export { reportsService } from './reports.service'
+export { aiUsageService } from './aiUsage.service'
+export { testFlowsService } from './testFlows.service'
+export { changeTrackerService } from './changeTracker.service'
+
+export type { ScenarioQuery, GeneratePayload, GeneratedScenario } from './scenarios.service'
+export type { TestDataGeneratePayload } from './testData.service'
+export type { OnboardPayload, GenScenariosResult } from './applications.service'
+export type { RunRequest, RunResult } from './execution.service'
+export type { InvitePayload } from './users.service'
+export type { FlowRunResult } from './testFlows.service'
